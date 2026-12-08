@@ -13,6 +13,8 @@ Podcast curto e direto sobre os próximos passos da inteligência artificial gen
 **Publicado em:** 8 de dezembro de 2026  
 **Status:** publicado no Spotify.
 
+**Ouça no Spotify:** [De Assistentes a Agentes: o Fim das Interfaces Tradicionais?](https://open.spotify.com/episode/3cHxfL6dgDuodzkRrCIQyL?si=MKP6jaf_Q72DacS47O4UzQ)
+
 ### Sinopse
 
 Neste episódio, exploramos a diferença entre assistentes e agentes de inteligência artificial, como eles podem ajudar a realizar tarefas e por que decisões importantes ainda precisam de supervisão humana.
