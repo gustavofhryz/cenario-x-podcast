@@ -33,10 +33,6 @@ Neste episódio, exploramos a diferença entre assistentes e agentes de intelig�
 - [Anthropic — Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)
 - [Google Cloud — Agent AI Use Guidelines](https://cloud.google.com/terms/agentic-ai-use-guidelines)
 
-## Arquivos do projeto
-
-O repositório será completado com o áudio final do episódio, a capa do programa e a documentação dos prompts utilizados na produção.
-
 ## Curso
 
 Projeto desenvolvido como atividade prática do curso **Criando um Podcast com IAs Generativas**, da DIO.
